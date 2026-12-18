@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Product } from '../types/product';
 import { getProductsMock } from '../mocks/products';
-import Header from '../components/Header';
 import ProductList from '../components/ProductList';
 
 export default function Dashboard() {
@@ -17,7 +16,7 @@ export default function Dashboard() {
 
   return (
     <div style={{ minHeight: '100vh', background: '#f8fafc' }}>
-      <Header />
+      
 
       <main style={{ maxWidth: 1100, margin: '0 auto', padding: 24 }}>
         <h1 style={{ marginBottom: 8 }}>TechShop Admin</h1>
